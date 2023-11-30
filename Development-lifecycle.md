@@ -21,7 +21,31 @@ Voor het ontwerp heb ik mijn ontwerp van de vorige sprint erbij gepakt en hier e
 # bouwen
 
 Ik ben helemaal van scratch begonnen met bouwen. Mijn code is opgedeeld in een header, nav en main. 
-Ik heb een header gemaakt en in de header heb ik een zoekbar toegevoegd. Na het maken van de header ben ik begonnen met het bouwen van een navigatiebar. Deze bestond in principe al vanuit het template van Amber (2e jaarsstudent). Maar ik wilde toch nog een poging doen om deze zelf te bouwen. Het lukte mij alleen niet om er een functie op te zetten waarbij de navigatiebar ook dicht te klappen is. Dus dat had ik even gelaten voor wat het is. Ik ben toen verder gaan werken aan de main content, de uitleningen. Hier heb ik hetzelfde concept gebruikt als bij de vorige sprint, maar opnieuw gecodeerd. Wel heb ik wat veranderd qua kleur en contrast. Mijn verlengen button heb ik veranderd van rood naar wit, omdat dit te alarmerend over kwam. Ook heb ik de tekst van zwart veranderd naar grijs, omdat dit in vormgeving te hard was volgens de opdrachtgever. Verder heb ik ook knoppen toegevoegd bij de producten, door buttons in dezelfde div te zetten als de artikelen. Helaas lukte mij het nog niet om deze ook werkend te krijgen. Daarna heb ik op een aantal buttons de disabled-functie toegevoegd. Zodat alleen boeken korter dan een inlevertijd van 5 dagen verlengd kunnen worden.
+Ik heb een header gemaakt en in de header heb ik een zoekbar toegevoegd. Na het maken van de header ben ik begonnen met het bouwen van een navigatiebar. Deze bestond in principe al vanuit het template van Amber (2e jaarsstudent). Maar ik wilde toch nog een poging doen om deze zelf te bouwen. Het lukte mij alleen niet om er een functie op te zetten waarbij de navigatiebar ook dicht te klappen is. Dus dat had ik even gelaten voor wat het is. Ik ben toen verder gaan werken aan de main content, de uitleningen. Hier heb ik hetzelfde concept gebruikt als bij de vorige sprint, maar opnieuw gecodeerd. Wel heb ik wat veranderd qua kleur en contrast. Mijn verlengen button heb ik veranderd van rood naar wit, omdat dit te alarmerend over kwam. Ook heb ik de tekst van zwart veranderd naar grijs, omdat dit in vormgeving te hard was volgens de opdrachtgever. Verder heb ik ook knoppen toegevoegd bij de producten, door buttons in dezelfde div te zetten als de artikelen. Helaas lukte mij het nog niet om deze ook werkend te krijgen. Daarna heb ik op een aantal buttons de disabled-functie toegevoegd. Zodat alleen boeken korter dan een inlevertijd van 5 dagen verlengd kunnen worden. 
+
+``` CSS
+.item button:disabled {
+    color: #D8D9D9;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+```
+
+Met @media heb ik de zoekbalk verkort, zodat deze op mobiel ook past. Door er op te hoveren wordt de zoekbalk weer verlengd.
+
+
+```CSS
+@media screen and (max-width: 40rem) {
+    .search-bar input {
+        width: 0rem;
+    }
+
+.search-bar:hover input {
+        width: 6rem;
+    }
+
+```
+
 
 Door de aanpassing van de kleuren, is de pagina minder toegankelijk geworden. Om dit op te lossen heb ik contrast modus toegevoegd
 voor een hoger contrast. Deze moet dan net zo gaan werken als de darkmode. Omdat ik hiervoor Javascript nodig heb, werkt deze modus nog niet.
